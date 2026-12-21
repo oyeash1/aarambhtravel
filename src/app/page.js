@@ -257,6 +257,42 @@ export default function Home() {
                 <h5 className="font-bold text-[#29181B] text-[11px] mb-0.5">7. Force Majeure</h5>
                 <p className="text-[#6B5B60]">We are not liable for changes or cancellations due to acts of God, strikes, train delays, landslides, or sudden regional government orders.</p>
               </div>
+
+              <div>
+                <h5 className="font-bold text-[#29181B] text-[11px] mb-0.5">8. Travel Delays & Voluntary Changes</h5>
+                <div className="space-y-1 text-[#6B5B60]">
+                  <p>Arambh Travel shall not be held responsible for delays, cancellations, or disruptions caused by railway authorities, airlines, road conditions, weather, or other circumstances beyond its reasonable control.</p>
+                  <p>If a guest voluntarily decides to cancel or change the originally booked mode of transportation (such as choosing a flight instead of a train), any additional expenses arising from such changes shall be borne entirely by the guest.</p>
+                  <p>Any refund for cancelled transportation will be subject to the applicable cancellation rules of the respective service provider and the actual refund received.</p>
+                </div>
+              </div>
+
+              <div>
+                <h5 className="font-bold text-[#29181B] text-[11px] mb-0.5">9. Early Arrival & Hotel Check-In Policy</h5>
+                <div className="space-y-1 text-[#6B5B60]">
+                  <p>Hotel check-in and check-out timings will be strictly as per the hotel property&apos;s official policy and the timings communicated in the travel itinerary.</p>
+                  <p>Early check-in is subject to room availability and hotel approval. Arambh Travel does not guarantee early check-in, regardless of the guest&apos;s arrival time or personal circumstances.</p>
+                  <p>If guests arrive before the scheduled check-in time and wish to access a room earlier, any additional charges for early check-in, an additional night, or alternative accommodation shall be borne by the guests.</p>
+                </div>
+              </div>
+
+              <div>
+                <h5 className="font-bold text-[#29181B] text-[11px] mb-0.5">10. Alternative Accommodation & Hotel Changes</h5>
+                <div className="space-y-1 text-[#6B5B60]">
+                  <p>If guests are dissatisfied with their allotted accommodation due to personal preferences, or independently choose to shift to another hotel, all additional expenses shall be borne by the guests.</p>
+                  <p>Arambh Travel shall not be responsible for the cost, quality, services, or arrangements of any alternative accommodation independently selected or booked by guests.</p>
+                  <p>Any assistance provided by Arambh Travel in arranging alternative accommodation shall be subject to availability and additional charges, which must be communicated to and approved by the guests.</p>
+                </div>
+              </div>
+
+              <div>
+                <h5 className="font-bold text-[#29181B] text-[11px] mb-0.5">11. Changes to Travel Arrangements & Missed Services</h5>
+                <div className="space-y-1 text-[#6B5B60]">
+                  <p>Any changes made by guests to their transportation, arrival or departure timings, hotel bookings, itinerary, or other travel arrangements without prior written confirmation from Arambh Travel shall be at their own risk and expense.</p>
+                  <p>Arambh Travel shall not be obligated to provide refunds, reimbursements, or complimentary alternative arrangements for services missed or affected due to changes independently made by guests.</p>
+                  <p>Any additional transportation, accommodation, meals, or other expenses resulting from such changes shall be the sole responsibility of the guests.</p>
+                </div>
+              </div>
             </div>
           </div>
 
