@@ -293,6 +293,22 @@ export default function Home() {
                   <p>Any additional transportation, accommodation, meals, or other expenses resulting from such changes shall be the sole responsibility of the guests.</p>
                 </div>
               </div>
+
+              <div>
+                <h5 className="font-bold text-[#29181B] text-[11px] mb-0.5">12. Alternative Travel Arrangements & Ticket Refunds</h5>
+                <div className="space-y-1 text-[#6B5B60]">
+                  <p>If a guest chooses not to travel using the ticket provided by our company and makes alternative travel arrangements, the following refund policy will apply:</p>
+                  <ul className="list-disc pl-4 space-y-1">
+                    <li>
+                      <span className="font-semibold text-[#29181B]">Advance Cancellation:</span> Guests who inform us at least 3 days (72 hours) prior to the scheduled departure will be eligible for a refund of only 30% of the ticket amount.
+                    </li>
+                    <li>
+                      <span className="font-semibold text-[#29181B]">Last-Minute Cancellation:</span> Guests who request cancellation or change their travel plans less than 3 days (72 hours) before the scheduled departure will be eligible for a refund of only 10% of the ticket amount.
+                    </li>
+                  </ul>
+                  <p>The remaining ticket amount will be non-refundable in both cases.</p>
+                </div>
+              </div>
             </div>
           </div>
 
